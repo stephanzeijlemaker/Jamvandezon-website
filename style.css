@@ -54,7 +54,7 @@ em{font-style:italic}
 .split{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
 .split.reverse .img{order:-1}
 .split .img img{border-radius:2px}
-.portrait img{aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+.portrait img{aspect-ratio:4/5;object-fit:cover;object-position:center 40%}
 .intro{max-width:720px;margin-bottom:46px}
 .intro p{color:var(--muted)}
 

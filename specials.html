@@ -14,7 +14,8 @@
 
 <header class="top">
   <a href="index.html" class="wordmark">JAMVANDEZON</a>
-  <nav>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu openen"><span></span><span></span><span></span></button>
+  <nav id="menu">
     <a href="index.html#idee">Idee</a>
     <a href="index.html#werkwijze">Werkwijze</a>
     <a href="index.html#smaken">Smaken</a>
@@ -87,5 +88,10 @@
   <span>© 2026</span>
 </footer>
 
+<script>
+(function(){var t=document.querySelector('.top'),b=document.querySelector('.menu-toggle');
+if(!b)return;b.addEventListener('click',function(){var o=t.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Menu sluiten':'Menu openen');});
+document.querySelectorAll('#menu a').forEach(function(a){a.addEventListener('click',function(){t.classList.remove('open');b.setAttribute('aria-expanded',false);});});})();
+</script>
 </body>
 </html>

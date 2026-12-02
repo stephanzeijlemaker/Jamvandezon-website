@@ -131,6 +131,8 @@ nav a[aria-current]{color:var(--framboos)}
 
 .page-hero.compact{padding-top:40px;align-items:center}
 .page-hero.compact .img img{aspect-ratio:4/3;max-height:440px}
+.page-hero.compact .img.jar{max-width:460px;justify-self:end}
+.page-hero.compact .img.jar img{aspect-ratio:auto;max-height:none}
 .block.tight{padding-top:56px}
 .block.tight .intro{margin-bottom:28px}
 .block.tight .steps{gap:28px 56px;margin-bottom:40px}
